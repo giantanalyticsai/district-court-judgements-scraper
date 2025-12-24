@@ -1,0 +1,2 @@
+# Captcha solver module
+

@@ -1,0 +1,14 @@
+tqdm
+requests
+bs4
+lxml
+boto3
+pyarrow
+pandas
+pydantic
+onnx
+onnxruntime
+torch>=2.0.0
+torchvision>=0.15.0
+Pillow
+colorlog
